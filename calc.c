@@ -12,6 +12,7 @@ int main() {
 
     printf("sum = %d\n", sum);
     printf("diff = %d\n", diff);
+    printf("calculation finished.\n");
 
     return 0;
 }
